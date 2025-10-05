@@ -1,0 +1,26 @@
+[project]
+name = "mcp-assignment4"
+version = "0.1.0"
+description = "MCP Assignment 4 - Math Agent with MCP Server"
+requires-python = ">=3.10"
+dependencies = [
+    "python-dotenv>=1.0.0",
+    "mcp>=1.0.0",
+    "openai>=1.0.0",
+    "pillow>=10.0.0",
+    "appscript>=1.3.0",
+]
+
+[project.optional-dependencies]
+windows = [
+    "pywinauto>=0.6.8",
+    "pywin32>=306",
+]
+macos = [
+    "appscript>=1.2.0",
+]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+    "flake8>=6.0.0",
+]
